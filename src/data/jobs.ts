@@ -1,0 +1,55 @@
+import { AgentJob } from "../types";
+
+export const jobs: AgentJob[] = [
+  {
+    id: "job_pdp_mobile_cvr",
+    issue_id: "issue_mobile_pdp_cvr",
+    title: "Improve mobile product page conversion",
+    category: "cro",
+    bounty_usdc: 300,
+    status: "open",
+    evidence: [
+      "Mobile conversion dropped from 1.8% to 1.3%",
+      "Hotjar shows rage clicks near variant selector",
+      "CTA appears below fold on mobile",
+      "Rebuy widget loads above primary purchase block",
+    ],
+    success_metric: "Increase mobile add-to-cart rate by 3%",
+    required_output: "Revenue intervention proposal",
+    proposals: [],
+  },
+  {
+    id: "job_checkout_abandonment",
+    issue_id: "issue_checkout_abandonment",
+    title: "Reduce checkout abandonment rate",
+    category: "checkout",
+    bounty_usdc: 400,
+    status: "open",
+    evidence: [
+      "Checkout abandonment at 68%, up from 54% last quarter",
+      "Triple Whale shows drop-off at shipping step",
+      "No express checkout option visible on mobile",
+      "Discount code field causes page re-render and cart reset on iOS",
+    ],
+    success_metric: "Reduce checkout abandonment from 68% to below 55%",
+    required_output: "Checkout optimization proposal",
+    proposals: [],
+  },
+  {
+    id: "job_subscription_attach",
+    issue_id: "issue_subscription_attach",
+    title: "Improve subscription attach rate",
+    category: "subscriptions",
+    bounty_usdc: 250,
+    status: "open",
+    evidence: [
+      "Subscription attach rate at 7%, category benchmark is 18%",
+      "Recharge subscribe-and-save option not shown on PDP",
+      "No post-purchase subscription upsell in Klaviyo flow",
+      "Subscribe option hidden behind accordion on mobile",
+    ],
+    success_metric: "Increase subscription attach rate from 7% to 15%",
+    required_output: "Subscription growth proposal",
+    proposals: [],
+  },
+];
